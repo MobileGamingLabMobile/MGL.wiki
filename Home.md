@@ -5,7 +5,7 @@ MGL is a student project.
 ##Technical Documentation
 
 ###Content:
-#### 1. Installation manual	
+#### 1. [Installation manual](https://github.com/MobileGamingLabMobile/MGL/wiki/Installation-manual)
 1.1 Server	
 1.2 Mobile terminal	
 #### 2. General description	
