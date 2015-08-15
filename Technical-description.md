@@ -138,7 +138,7 @@ boolean	[item.id]
 ####3.2 Community-Surface
 The community website is a one-pager realized with [Angular.js](https://angularjs.org/). There are several templates: sign-up, log-in, profile, changeProfile, gameinfo, selectGame, help and game. The Framework [Foundation5](http://foundation.zurb.com/) is used to create a simple layout and a webpage easy to use. All games are listed in tables which are built with the plug-in [datatables](datatables.net). This gives the advantage that it provides sort, search and paging functions. Furthermore the plug-in [rateYo](http://prrashi.github.io/rateYo/) is used to enable the rating of the games. During the game a map is displayed and for this reason [leaflet](http://leafletjs.com/) is integrated.
 
-![https://cloud.githubusercontent.com/assets/8963999/9289969/efcdaeca-4380-11e5-80f9-66d938a2bc1e.png](Bild 2)
+![Community Structure](https://cloud.githubusercontent.com/assets/8963999/9289969/efcdaeca-4380-11e5-80f9-66d938a2bc1e.png)
 
 ####3.3 Interfaces (RestAPI / Websockets)
 The communication between server and client is implemented using the REST communication pattern and websockets. The exchange objects are JSON object, since it is the easiest object to parse in a JavaScript environment. The API’s are split into four main areas:
