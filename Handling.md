@@ -17,11 +17,11 @@ Those requests are just some examples how you can create objects with the editor
 ####4.2 Playing the game on the mobile terminal
 The first step is to install the application via an .apk file which can be found on the server. After starting the MGL-app the user is asked to sign in with an existing account or to register.
 
-<img src="https://cloud.githubusercontent.com/assets/8963999/9290040/7576aef8-4383-11e5-8a9a-a13ad8037d92.png" alt="Drawing" style="width:50px;"/>
+![Bild8](https://cloud.githubusercontent.com/assets/8963999/9290040/7576aef8-4383-11e5-8a9a-a13ad8037d92.png)
 
 To personalize an account the user may add information about himself, such as name, profession, country or city. Those will be displayed on the personal profile page.
 
-![Bild9](https://cloud.githubusercontent.com/assets/8963999/9290041/8919aac8-4383-11e5-9094-64e5a883a787.png =100x)
+![Bild9](https://cloud.githubusercontent.com/assets/8963999/9290041/8919aac8-4383-11e5-9094-64e5a883a787.png)
 
 All games are shown on the gameselect page. These can be filtered to display only those the user has created or is subscribed to (those functions are also provided on the profile page). Furthermore a search bar and a rating system help the user finding games to fit his interests.
 
