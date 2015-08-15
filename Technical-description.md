@@ -1,9 +1,11 @@
 ###3. Technical description of functionalities and structures
 ####3.1 Database
 The database is MongoDB (https://www.mongodb.org/) saving all the information and models needed for the application. The JSON format is used while saving the data. Below the database schemes and consider the name.id is automatically generated.
-user.profile
-name	profession	country	city	avatar
-string	string	string	string	
+user.profile 
+
+| name | profession | country | city | avatar |      
+| ---- | ---------- | ------- | ---- | ------ |
+|string|string	    |string   |string|        |
 user.login
 email	password	registration	session_key	last
 string	string	date	string	date
