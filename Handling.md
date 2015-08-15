@@ -21,7 +21,7 @@ The first step is to install the application via an .apk file which can be found
 
 To personalize an account the user may add information about himself, such as name, profession, country or city. Those will be displayed on the personal profile page.
 
-![Bild9](https://cloud.githubusercontent.com/assets/8963999/9290041/8919aac8-4383-11e5-9094-64e5a883a787.png =250)
+![Bild9](https://cloud.githubusercontent.com/assets/8963999/9290041/8919aac8-4383-11e5-9094-64e5a883a787.png =100x20)
 
 All games are shown on the gameselect page. These can be filtered to display only those the user has created or is subscribed to (those functions are also provided on the profile page). Furthermore a search bar and a rating system help the user finding games to fit his interests.
 
