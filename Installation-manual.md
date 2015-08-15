@@ -92,7 +92,7 @@ For testing the Developer has to allow USB Debugging under ‘Settings’-> ‘D
 
 	After modifying the application in Netbeans the source can be be built. To test the application on a mobile device the developer can select if  he or she wants to run the application on a emulated or a mobile device and run the project.
 
- ![Bild1](https://drive.google.com/file/d/0B2AqqWI3MRsTN0FjRFNXcE5CNVE/view?usp=sharing)
+ [Bild1](https://drive.google.com/file/d/0B2AqqWI3MRsTN0FjRFNXcE5CNVE/view?usp=sharing)
 
 	If he or she doesn’t use Netbeans but an ordinary editor you can build and test the application with this commands:
 	To only build project/path/to/project/ cordova build android
