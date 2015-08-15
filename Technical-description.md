@@ -1,141 +1,194 @@
 ###3. Technical description of functionalities and structures
 ####3.1 Database
 The database is MongoDB (https://www.mongodb.org/) saving all the information and models needed for the application. The JSON format is used while saving the data. Below the database schemes and consider the name.id is automatically generated.
-user.profile 
+######user.profile 
 
 | name | profession | country | city | avatar |      
 | ---- | ---------- | ------- | ---- | ------ |
 |string|string	    |string   |string|        |
-user.login
-email	password	registration	session_key	last
-string	string	date	string	date
-user.games
-owned	subscribed			
-[game.id]	[game.id]			
 
-gameSession
-started	owner	players	groups	game
-date	user.id	[playerInstance.id]	[group.id]	game.id
+######user.login
+|email	|password	|registration	|session_key	|last |
+| ---- | ---------- | ------- | ---- | ------ |
+|string	|string	|date	|string	|date |
 
-playerInstance
-user	availableQuests	finishedQuests	activeQuest
-user.id	[quest.id]	[quest.id]	quest.id
+######user.games
+|owned	|subscribed	|
+| ---- | ---------- |	
+|[game.id]	|[game.id]	|		
 
-comment
-user	game	rating	time	text
-user.id	game.id	integer	date	string
+######gameSession
+|started	|owner	|players	|groups	|game |
+| ---- | ---------- | ------- | ---- | ------ |
+|date	|user.id	|[playerInstance.id]	|[group.id]	|game.id|
 
-game.metadata
-name	description	category	owner	published	publishedDate	comments	rating	
-string	string	[string]	user.id	boolean	date	[comment.id]	double	
-game.components
-quest	questCollections	scenes	plots	boundary	roles	objects	items	resources
-[quest.id]	[questCollection.id]	[scene.id]	[plot.id]	double, double, double,double	[string]	[object.id]	[item.id]	[resource.id]
+######playerInstance
+|user	|availableQuests	|finishedQuests	|activeQuest|
+| ---- | ---------- | ------- | ---- | 
+|user.id	|[quest.id]	|[quest.id]|	quest.id|
 
-quest
-requirements	description	tasks	questEvent	started	finished	title	available
-[trigger.id]	content.id	[interaction.id]	questEvent.id	boolean	boolean	string	boolean
+######comment
+|user	|game	|rating	|time	|text|
+| ---- | ---------- | ------- | ---- | ------ |
+|user.id	|game.id	|integer	|date	|string|
 
-questCollection
-quests	plot
-[quest.id]	[quest.id]
+######game.metadata
+|name	|description	|category	|owner	|published	|publishedDate	|comments	|rating	|
+| ---- | ---------- | ------- | ---- | ------ | ------- | ---- | ------ |
+|string	|string	|[string]	|user.id	|boolean	|date	|[comment.id]	|double	|
 
-scene
-questCollection	trigger	questEvent
-[questCollection.id]	[trigger.id]	questEvent.id
+######game.components
+|quest	|questCollections	|scenes	|plots	|boundary	|roles	|objects	|items	|resources|
+| ---- | ---------- | ------- | ---- | ------ | ------- | ---- | ------ |----|
+|[quest.id]	|[questCollection.id]	|[scene.id]	|[plot.id]	|double, double, double,double	|[string]	|[object.id]	|[item.id]	|[resource.id]|
 
-questEvent
-sequence	title	actions
-[content.id]	string	[action.id]
+######quest
+|requirements	|description	|tasks	|questEvent	|started	|finished	|title	|available|
+| ---- | ---------- | ------- | ---- | ------ | ------- | ---- | ------ |
+|[trigger.id]	|content.id	|[interaction.id]	|questEvent.id	|boolean	|boolean	|string	|boolean|
 
-interaction
-trigger	actions
-[trigger.id]	[action.id]
+######questCollection
+|quests	|plot|
+| ---- | ---------- | 
+|[quest.id]	|[quest.id]|
 
-content
-name	url	type
-string	string	“image” | “video” | “sound” | “text”
+######scene
+|questCollection	|trigger	|questEvent|
+| ---- | ---------- | ------- | 
+|[questCollection.id]	|[trigger.id]	|questEvent.id|
 
-trigger
-conditions	triggered
-[condition.id]	boolean
+######questEvent
+|sequence	|title	|actions|
+| ---- | ---------- | ------- | 
+|[content.id]	|string	|[action.id]|
 
-condition
-name	available	type				
-string	boolean	string				
-condition.timeCondition
-countdown	beforeTime	betweenTime	afterTime			
-double	date	[date, date]	date			
-condition.progressCondition
-started	finished	quest				
-boolean	boolean	quest.id				
-condition.locationCondition
-coord	minSpeed	minDistance	item	player	buffer	
-[double, double]	double	double	item.id	player.id	double	
-condition.objectCondition
-collected	activated	used	spent	amount	object	player
-boolean	boolean	boolean	boolean	integer	object.id	player.id
-condition.groupCondition
-formed	numberOfPlayers	groupID				
-boolean	integer	group.id				
-condition.inputCondition
-value	validated	performed				
-string	boolean	boolean				
-condition.playerCondition
-playerID	groupID	roleID	playsRole	roleAssigned	visible	
-player.id	group.id	string	boolean	boolean	boolean	
-condition.triggerCondition
-trigger	relation					
-[trigger.id]	string					
+######interaction
+|trigger	|actions|
+| ---- | ---------- | 
+|[trigger.id]	|[action.id]|
+
+######content
+|name	|url	|type|
+| ---- | ---------- | ------- | 
+|string	|string	|“image” / “video” / “sound” / “text”|
+
+######trigger
+|conditions	|triggered|
+| ---- | ---------- | 
+|[condition.id]	|boolean|
+
+######condition
+|name	|available	|type	|	
+| ---- | ---------- | ------- | 	
+|string	|boolean	|string		|
+
+######condition.timeCondition
+|countdown	|beforeTime	|betweenTime	|afterTime	|
+| ---- | ---------- | ------- | ---- | 	
+|double	|date	|[date, date]	|date	|	
+	
+######condition.progressCondition
+|started	|finished	|quest	|
+| ---- | ---------- | ------- |		
+|boolean	|boolean	|quest.id	|
+			
+######condition.locationCondition
+|coord	|minSpeed	|minDistance	|item	|player	|buffer	|
+| ---- | ---------- | ------- | ---- | ------ | ------- | 
+|[double, double]	|double	|double	|item.id	|player.id	|double	|
+
+######condition.objectCondition
+|collected	|activated	|used	|spent	|amount	|object	|player|
+| ---- | ---------- | ------- | ---- | ------ | ------- | ---- | 
+|boolean	|boolean	|boolean	|boolean	|integer	|object.id	|player.id|
+
+######condition.groupCondition
+|formed	|numberOfPlayers	|groupID	|
+| ---- | ---------- | ------- | 		
+|boolean	|integer	|group.id	|
+			
+######condition.inputCondition
+|value	|validated	|performed	|
+| ---- | ---------- | ------- | 	
+|string	|boolean	|boolean	|
+			
+######condition.playerCondition
+|playerID	|groupID	|roleID	|playsRole	|roleAssigned	|visible	|
+| ---- | ---------- | ------- | ---- | ------ | ------- | 
+|player.id	|group.id	|string|	boolean	|boolean	|boolean	|
+
+######condition.triggerCondition
+|trigger	|relation	|
+| ---- | ---------- |			
+|[trigger.id]	|string	|				
 
 
-action
-type	game						
-string	game.id						
-action.timeAction
-wait	countdown	startTime	stopTime				
-boolean	integer	boolean	boolean				
-action.progressAction
-start	unlock	finish	update	interaction	game		
-boolean	boolean	boolean	boolean	interaction.id	game.id		
-action.objectAction
-add	resource	decreaseResource	item	addItem	player	removeItem	placeItemOnMap
-integer	resource.id	integer	item.id	boolean	player.id	boolean	boolean
-action.groupAction
-group	showPlayers	setVisibility					
-group.id	[player.id]	boolean					
+######action
+|type	|game	|
+| ---- | ---------- |					
+|string	|game.id	|
+					
+######action.timeAction
+|wait	|countdown	|startTime	|stopTime	|
+| ---- | ---------- | ------- | ---- | 		
+|boolean	|integer	|boolean	|boolean	|
+			
+######action.progressAction
+|start	|unlock	|finish	|update	|interaction	|game	|
+| ---- | ---------- | ------- | ---- | ------ | ------- |
+|boolean	|boolean	|boolean	|boolean	|interaction.id	|game.id	|	
 
-object
-item	resource	player	properties
-item.id	resource.id	player.id	properties.id
+######action.objectAction
+|add	|resource	|decreaseResource	|item	|addItem	|player|	removeItem	|placeItemOnMap|
+| ---- | ---------- | ------- | ---- | ------ | ------- | ---- | ------ |
+|integer	|resource.id	|integer	|item.id	|boolean	|player.id	|boolean	|boolean|
+
+######action.groupAction
+|group	|showPlayers|	setVisibility	|
+| ---- | ---------- | ------- | 			
+|group.id	|[player.id]	|boolean	|				
+
+######object
+|item	|resource	|player	|properties|
+| ---- | ---------- | ------- | ---- |
+|item.id	|resource.id	|player.id	|properties.id|
 
 
 
-properties
-name	type	value
-string	string	string
+######properties
+|name	|type	|value|
+| ---- | ---------- | ------- | 
+|string	|string	|string|
 
-item
-name	position	icon	actions	buffer
-string	GEOJSON	string	[action.id]	double
+######item
+|name	|position	|icon	|actions	|buffer|
+| ---- | ---------- | ------- | ---- | ------ | 
+|string	|GEOJSON	|string	|[action.id]	|double|
 
-resource
-value	name	description
-integer	string	string
+######resource
+|value	|name	|description|
+| ---- | ---------- | ------- | 
+|integer	|string	|string|
 
-player
-position	buffer	resource	groups	properties	roleName	user
-[double, double]	double	[resource.id]	[group.id]	properties.id	string	user.id
-player.inventar
-enabled	slot					
-boolean	[item.id]					
+#####player
+|position	|buffer	|resource	|groups	|properties	|roleName	|user|
+| ---- | ---------- | ------- | ---- | ------ | ------- | ---- | 
+|[double, double]	|double	|[resource.id]	|[group.id]	|properties.id	|string	|user.id|
 
-group
-member	properties
-[player.id]	properties.id
-group.inventar
-enabled	capacity
-boolean	[item.id]
+######player.inventar
+|enabled	|slot		|
+| ---- | ---------- | 		
+|boolean	|[item.id]	|				
+
+######group
+|member	|properties|
+| ---- | ---------- | 
+|[player.id]	|properties.id|
+
+######group.inventar
+|enabled	|capacity|
+| ---- | ---------- |
+|boolean	|[item.id]|
 
 ####3.2 Community-Surface
 The community website is a one-pager realized with [Angular.js](https://angularjs.org/). There are several templates: sign-up, log-in, profile, changeProfile, gameinfo, selectGame, help and game. The Framework [Foundation5](http://foundation.zurb.com/) is used to create a simple layout and a webpage easy to use. All games are listed in tables which are built with the plug-in [datatables](datatables.net). This gives the advantage that it provides sort, search and paging functions. Furthermore the plug-in [rateYo](http://prrashi.github.io/rateYo/) is used to enable the rating of the games. During the game a map is displayed and for this reason [leaflet](http://leafletjs.com/) is integrated.
