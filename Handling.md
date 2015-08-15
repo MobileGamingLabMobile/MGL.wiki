@@ -28,4 +28,4 @@ When selecting a game further information is displayed and the game can be start
 ![Bild11](https://cloud.githubusercontent.com/assets/8963999/9290045/9e872ab6-4383-11e5-8d3a-b70c772dfebe.png)
 
 After starting a game the user is asked to select a role. Finally the actual game page is displayed. It contains a centered map with markers, several buttons for tasks, items, options and help and labels, e.g. with the current task or if a new task has been added. Furthermore the user can choose between the available tasks. 
-![Bild12]()
+![Bild12](https://cloud.githubusercontent.com/assets/8963999/9290075/0992d868-4385-11e5-8126-f6436c4beccb.jpg)
