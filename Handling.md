@@ -16,16 +16,21 @@ Those requests are just some examples how you can create objects with the editor
 
 ####4.2 Playing the game on the mobile terminal
 The first step is to install the application via an .apk file which can be found on the server. After starting the MGL-app the user is asked to sign in with an existing account or to register.
+
 ![Bild8](https://cloud.githubusercontent.com/assets/8963999/9290040/7576aef8-4383-11e5-8a9a-a13ad8037d92.png)
 
 To personalize an account the user may add information about himself, such as name, profession, country or city. Those will be displayed on the personal profile page.
+
 ![Bild9](https://cloud.githubusercontent.com/assets/8963999/9290041/8919aac8-4383-11e5-9094-64e5a883a787.png)
 
 All games are shown on the gameselect page. These can be filtered to display only those the user has created or is subscribed to (those functions are also provided on the profile page). Furthermore a search bar and a rating system help the user finding games to fit his interests.
+
 ![Bild10](https://cloud.githubusercontent.com/assets/8963999/9290043/950ce192-4383-11e5-85d0-ee0b9df93038.png)
 
 When selecting a game further information is displayed and the game can be started via a button. Additionally comments from other players and a link to the author are provided.
+
 ![Bild11](https://cloud.githubusercontent.com/assets/8963999/9290045/9e872ab6-4383-11e5-8d3a-b70c772dfebe.png)
 
 After starting a game the user is asked to select a role. Finally the actual game page is displayed. It contains a centered map with markers, several buttons for tasks, items, options and help and labels, e.g. with the current task or if a new task has been added. Furthermore the user can choose between the available tasks.
+
 ![Bild12](https://cloud.githubusercontent.com/assets/8963999/9290075/0992d868-4385-11e5-8126-f6436c4beccb.jpg)
