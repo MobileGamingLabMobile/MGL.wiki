@@ -17,6 +17,7 @@ Those requests are just some examples how you can create objects with the editor
 ####4.2 Playing the game on the mobile terminal
 The first step is to install the application via an .apk file which can be found on the server. After starting the MGL-app the user is asked to sign in with an existing account or to register.
 
+<img src="https://cloud.githubusercontent.com/assets/8963999/9290040/7576aef8-4383-11e5-8a9a-a13ad8037d92.png" width="48">
 ![Bild8](https://cloud.githubusercontent.com/assets/8963999/9290040/7576aef8-4383-11e5-8a9a-a13ad8037d92.png)
 
 To personalize an account the user may add information about himself, such as name, profession, country or city. Those will be displayed on the personal profile page.
