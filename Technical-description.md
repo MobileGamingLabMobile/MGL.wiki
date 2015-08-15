@@ -158,6 +158,7 @@ A central role in the games plays a map. On this map little icons can be placed 
                 
 Another element of the game are items. All objects which are placed on the map are of this category. The player can store items in his inventar. These items can be activated by the player to execute a certain action. Simple values which need to be stored for the player, but can not start an interaction within the game, are also considered within the data model.
 
+![Game Structure](https://cloud.githubusercontent.com/assets/8963999/9289984/86d50048-4381-11e5-88ae-f57bec747a90.png)
 The picture shows an activity diagram which describes the core line of action of the games which could be build. The diagram does not mention: multiplayer aspects, other conditions beside the client values (like time,...), other events which could happen (Text, pictures, videos,... appear or resource values are changed and items are added lost). 
 The box in grey marks that this is a nice feature, but it is not considered in the database, yet.
 
@@ -175,6 +176,7 @@ While the “player” object created by the editor mainly describes the general
 
 The actions of the player (moving in the real world, activate items,...) need to be evaluated to check if the active quest is solved. This is done by the game engine which is located at the server. As that are multiplayer games the values of different players can influence the evaluation. For example it should be possible to compute the distance between the players using their GPS positions.
 The architecture of the game engine is designed as a flow.
+![GameEngine Structure](https://cloud.githubusercontent.com/assets/8963999/9290004/39be2f40-4382-11e5-9511-62138120749a.png)
 The architecture of the game engine is designed as a flow. The core process of the engine is shown on the left part of the picture. At the beginning there are the values which were send from the smartphone application of the player. These are tested if they fulfill one or more of the defined conditions. If a condition is fulfilled then all existing triggers are checked if they link to the fulfilled condition. The triggers which are found are then checked if all of their conditions are fulfilled. The same will be done with the interactions. All interactions where all their triggers triggered will then execute one or more actions.
 The right part of the picture shows the connection of the game engine to other game elements. The status of the Conditions, Trigger and Interactions are stored in the “Session” object, which is part of the Progress Controller. The Progress Controller links to the “PlayerInstance” object, which stores the active quest. If all Triggers were triggered that are needed to finish that quest, the Progress Controller executes the related actions and sequences.
 
