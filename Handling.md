@@ -8,7 +8,10 @@ Intentionally the main purpose of the editor was to provide an easy way to creat
 To achieve this one can use a RESTClient browser plugin. We used for debugging the plugin [RESTClient](http://restclient.net/).
 
 ######Create new game
- 
+![Bild4](https://cloud.githubusercontent.com/assets/8963999/9289988/b746f6aa-4381-11e5-909e-d199893ef5e3.png)
+![Bild5](https://cloud.githubusercontent.com/assets/8963999/9290015/8021e8c8-4382-11e5-84d2-d26404f78d59.png)
+![Bild6](https://cloud.githubusercontent.com/assets/8963999/9290018/93b88518-4382-11e5-8c87-a695d843516d.png)
+![Bild7](https://cloud.githubusercontent.com/assets/8963999/9290020/9f593066-4382-11e5-93a8-bd30c8b0dacb.png)
 Those requests are just some examples how you can create objects with the editor API. To get an overview about the full functionalities of the editor, please look up the API description.
 
 ####4.2 Playing the game on the mobile terminal
